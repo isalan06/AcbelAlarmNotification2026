@@ -22,5 +22,8 @@
 - Adaptive Cards
 	- AdaptiveCards - Version: 3.1.0
 
+- Ports
+	- System.IO.Ports - Version: 10.0.5
+
 
 
